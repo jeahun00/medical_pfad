@@ -1,0 +1,16 @@
+
+*.npy
+*.npz
+*.pyc
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.pyc
+*.log
+*.wandb
+*.zip
+*.tar
+*.tar.gz
+*.mp4
+*.pt
