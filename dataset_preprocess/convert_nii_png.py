@@ -1,3 +1,7 @@
+"""
+NIfTI (.nii 또는 .nii.gz) 파일을 PNG 이미지 시리즈로 변환하는 스크립트입니다.
+"""
+
 import os
 import argparse
 import nibabel as nib
@@ -120,6 +124,8 @@ python dataset_preprocess/convert_nii_png.py \
 python dataset_preprocess/convert_nii_png.py \
     -i /code/code/datasets/HCP_1200_subject/100206/T1w/T1w_acpc_dc_restore.nii.gz \
     -o dataset_preprocess/convert_nii_png
+
+
     
 ===============================================================================================
 

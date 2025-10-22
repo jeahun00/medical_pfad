@@ -136,11 +136,11 @@ if __name__ == '__main__':
     
     
 """
-python generate_artifact/gen_artifact_hcp_pfad_ver.py \
+python generate_artifact/gen_motion_artifact_hcp_pfad_ver.py \
     --input /code/code/datasets/HCP_1200_subject/100206/T1w/T2w_acpc_dc_restore_brain.nii.gz \
-    --output generate_artifact/gen_artifact_hcp_pfad_ver
+    --output generate_artifact/gen_motion_artifact_hcp_pfad_ver
 
-python generate_artifact/gen_artifact_hcp_pfad_ver.py \
+python generate_artifact/gen_motion_artifact_hcp_pfad_ver.py \
     --input /code/code/datasets/HCP_1200_subject/100206/T1w/T2w_acpc_dc_restore.nii.gz \
-    --output generate_artifact/gen_artifact_hcp_pfad_ver
+    --output generate_artifact/gen_motion_artifact_hcp_pfad_ver
 """

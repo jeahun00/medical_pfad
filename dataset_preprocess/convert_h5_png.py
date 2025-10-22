@@ -1,3 +1,7 @@
+"""
+FastMRI 데이터셋의 h5 파일을 PNG 이미지로 변환하는 스크립트입니다.
+"""
+
 import os
 import argparse
 import h5py
